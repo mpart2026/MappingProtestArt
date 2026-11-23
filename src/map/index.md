@@ -112,6 +112,21 @@ toc: false
   z-index: 1;
 }
 
+.artwork-count {
+  position: absolute;
+  bottom: 25px;
+  left: 10px;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 7px 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  pointer-events: none;
+}
+
 </style>
 
 <h1> Map </h1>
@@ -161,6 +176,11 @@ const themes = [...new Set(data.map(row => row.Theme).filter(Boolean))].sort();
 // const mapContainer = document.querySelector("#map-container");
 
 const mapContainer = document.querySelector("#map-container");
+
+// Artwork count display
+const artworkCount = document.createElement("div");
+artworkCount.className = "artwork-count";
+mapContainer.parentNode.appendChild(artworkCount);
 
 // Create filter row
 const filterRow = document.createElement("div");
@@ -333,6 +353,9 @@ function updateMap() {
     
     markers.push(marker);
   });
+
+// Update artwork count based on artworks with valid coordinates
+  artworkCount.textContent = `Total Artwork(s): ${markers.length}`;
 
   if (markers.length > 0) {
     const validCoords = filteredData

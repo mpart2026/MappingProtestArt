@@ -33,6 +33,7 @@ const manualSources = [
   "Best, Makeda, and Baca, Miguel de, eds. Conflict, Identity, and Protest in American Art. Newcastle-upon-Tyne: Cambridge Scholars Publishing, 2016.",
   "Bose, S. “Democratising Dissent: Counter-Hegemony Through Art in India’s Citizenship Protests.” Critical Debates in Humanities, Science and Global Justice, 5, Issue 1 (2025), 31–43.",
   "Brenner, Lexa. “The Bansky Effect Revolutionizing Humanitarian Protest Art.“ Harvard International Review 40, no. 2 (2019)",
+  "Cronin, J. Keri, and Kirsty Robertson. Imagining Resistance : Visual Culture and Activism in Canada. Wilfrid Laurier University Press, 2013.",
   "de Baca, Miguel, and Makeda Best, eds. Conflict, Identity, and Protest in American Art. 1st ed. Newcastle upon Tyne, England: Cambridge Scholars Publishing, 2015.",
   "DeRosa, Robin Ph.D., “Webinar: Open Pedagogy, Social Justice, and the Practical Path to Commons-Oriented Learning“ (2021). Teaching, Learning & Assessment. 64.",
   "D’Ignazio, Catherine, and Lauren F. Klein. Data Feminism. The MIT Press, 2020.",
