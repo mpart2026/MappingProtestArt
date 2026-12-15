@@ -37,6 +37,7 @@ const manualSources = [
   "de Baca, Miguel, and Makeda Best, eds. Conflict, Identity, and Protest in American Art. 1st ed. Newcastle upon Tyne, England: Cambridge Scholars Publishing, 2015.",
   "DeRosa, Robin Ph.D., “Webinar: Open Pedagogy, Social Justice, and the Practical Path to Commons-Oriented Learning“ (2021). Teaching, Learning & Assessment. 64.",
   "D’Ignazio, Catherine, and Lauren F. Klein. Data Feminism. The MIT Press, 2020.",
+  "Gordon-Zolov, Terri. “Chile’s Estallido Social and the Art of Protest.” Sociologica (Bologna) [Bologna], vol. 17, no. 1, January 2023, pp. 41–55,",
   "Lynskey, Dorian. “Wall of Love: the incredible story behind the national Covid memorial.” The Guardian, 18 Jul 2021.",
   "Makhubu, Nomusa. “On Apartheid Ruins: Art, Protest and the South African Social Landscape.” Third Text 34, no. 4–5 (2020): 569–90.",
   "Radhakrishnan, Lini. “National Covid Memorial Wall.” Digital Memories Project Reviews, Vol. V, Spring 2025, City University of New York (CUNY).",
